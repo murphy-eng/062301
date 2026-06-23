@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+TC:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&family=Shippori+Mincho:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Noto Sans TC", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Shippori Mincho", "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-gold-50: #faf8f2;
+  --color-gold-100: #f2ebd9;
+  --color-gold-200: #e5d6b4;
+  --color-gold-300: #d4bc87;
+  --color-gold-500: #b5954f;
+  --color-gold-600: #9e7f3d;
+  --color-gold-700: #836730;
+  --color-gold-800: #685025;
+  
+  --color-japan-blue: #0b1c3d; /* Pabron / Taisho deep elegant blue */
+  --color-japan-teal: #1a456b;
+  --color-japan-red: #c63527; /* Traditional Tori or Shinto red */
+  --color-cream: #fbfbf9;
+}
+
+/* Base resets & scrollbars in elegant style */
+body {
+  font-family: var(--font-sans);
+  background-color: #f7f6f2; /* Soft Japanese tatami paper floor look */
+  color: #2c2a29;
+}
+
+/* Elegant custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f1ebd9;
+}
+::-webkit-scrollbar-thumb {
+  background: #b5954f;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9e7f3d;
+}
+
+/* Decorative grid pattern background */
+.japanese-grid {
+  background-size: 24px 24px;
+  background-image: linear-gradient(to right, rgba(181, 149, 79, 0.04) 1px, transparent 1px),
+                    linear-gradient(to bottom, rgba(181, 149, 79, 0.04) 1px, transparent 1px);
+}
+
+.japanese-linen {
+  position: relative;
+}
+.japanese-linen::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  opacity: 0.02;
+  pointer-events: none;
+  background-image: radial-gradient(#000 1px, transparent 0), radial-gradient(#000 1px, transparent 0);
+  background-size: 8px 8px;
+  background-position: 0 0, 4px 4px;
+}
+
+/* Custom styles for gold borders and seals */
+.gold-gradient-border {
+  border-image: linear-gradient(to right, #b5954f, #f2ebd9, #b5954f) 1;
+}
+
+/* Subtle text underline style for Japanese premium touch */
+.heading-underline {
+  position: relative;
+  display: inline-block;
+}
+.heading-underline::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 2px;
+  background-color: #b5954f;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.hover-trigger:hover .heading-underline::after {
+  transform: scaleX(1);
+}

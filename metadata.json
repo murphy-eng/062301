@@ -1,0 +1,6 @@
+{
+  "name": "Sankyo Estate 日本不動產與民宿專家",
+  "description": "提供東京都心一億日圓以上豪宅仲介服務，以及神奈川縣民宿資格取得、運營管理與資產仲介的一站式日系精緻房地產服務。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
